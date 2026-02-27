@@ -1,0 +1,342 @@
+[
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_ios_add_button.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/ios_add_button.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_dice_bg.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/dice_bg.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_item_order_mealtime.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/item_order_mealtime.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_input_bg_error.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/input_bg_error.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_wheel_outer_ring.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/wheel_outer_ring.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_ios_card_bg.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/ios_card_bg.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_ios_plus_icon.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/ios_plus_icon.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_dialog_category_selector.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/dialog_category_selector.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_ios_button_bg.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/ios_button_bg.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_activity_random.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/activity_random.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_food_chip_bg.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/food_chip_bg.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_dialog_add_food_with_time.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/dialog_add_food_with_time.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_view_dice_game.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/view_dice_game.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_calendar_dot.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/calendar_dot.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_timeline_dot.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/timeline_dot.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_item_calendar_day.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/item_calendar_day.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_ios_button_gradient.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/ios_button_gradient.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_ios_dialog_bg.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/ios_dialog_bg.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_activity_order_ios.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/activity_order_ios.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_item_category_dialog.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/item_category_dialog.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_item_order_ios.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/item_order_ios.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_ios_button_secondary.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/ios_button_secondary.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_wheel_bg.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/wheel_bg.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_meal_icon_bg.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/meal_icon_bg.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_input_bg_success.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/input_bg_success.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_view_wheel_game.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/view_wheel_game.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_ios_segmented_selected.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/ios_segmented_selected.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_ic_arrow_left.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/ic_arrow_left.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_wheel_circle.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/wheel_circle.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_input_bg.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/input_bg.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_activity_menu_manager.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/activity_menu_manager.xml"
+    },
+    {
+        "merged": "com.example.rainbow_menu.app-merged_res-35:/layout_view_wheel_game_new.xml.flat",
+        "source": "com.example.rainbow_menu.app-main-37:/layout/view_wheel_game_new.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_ios_segmented_bg.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/ios_segmented_bg.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_ic_delete.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_ic_settings.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_item_calendar_food.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/item_calendar_food.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_limited_badge.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/limited_badge.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_ios_search_bg.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/ios_search_bg.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_item_category_grid.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/item_category_grid.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_dialog_add_food_timeline.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/dialog_add_food_timeline.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_view_wheel_game_new.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/view_wheel_game_new.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_item_manage_food.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/item_manage_food.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_dialog_edit_food.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/dialog_edit_food.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_ios_badge.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/ios_badge.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_btn_secondary_bg.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/btn_secondary_bg.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_wheel_pointer.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/wheel_pointer.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_food_item_bg.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/food_item_bg.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_wheel_spin_button.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/wheel_spin_button.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_item_food_select.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/item_food_select.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_ic_edit.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/ic_edit.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_ios_tab_indicator.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/ios_tab_indicator.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_item_food_ios.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/item_food_ios.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_ic_arrow_right.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/ic_arrow_right.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_ic_expand_less.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/ic_expand_less.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_category_grid_item_selected_bg.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/category_grid_item_selected_bg.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_ios_blur_background.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/ios_blur_background.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_search_bg.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/search_bg.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_ic_expand_more.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/ic_expand_more.xml"
+    },
+    {
+        "merged": "com.example.rainbow_menu.app-merged_res-35:/drawable_refresh_button_bg.xml.flat",
+        "source": "com.example.rainbow_menu.app-main-37:/drawable/refresh_button_bg.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_activity_calendar.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/activity_calendar.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_item_food_chip.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/item_food_chip.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_item_timeline.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/item_timeline.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_dialog_random_result.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/dialog_random_result.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_item_food_chip_small.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/item_food_chip_small.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_bottom_sheet_bg.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/bottom_sheet_bg.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_view_box_game.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/view_box_game.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_food_icon_bg.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/food_icon_bg.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_circle_bg_ios.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/circle_bg_ios.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_timeline_bg.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/timeline_bg.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_wheel_center.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/wheel_center.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_item_category_ios.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/item_category_ios.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_activity_main_ios.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/activity_main_ios.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_btn_delete_bg.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/btn_delete_bg.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_category_selector_bg.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/category_selector_bg.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/layout_item_food_ios_grid.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/layout/item_food_ios_grid.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_ic_close.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/ic_close.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_radio_button_selector.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/radio_button_selector.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_category_grid_item_bg.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/category_grid_item_bg.xml"
+    },
+    {
+        "merged": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-merged_res-35:/drawable_calendar_day_selected.xml.flat",
+        "source": "/Users/konka/.gradle/daemon/8.2/com.example.rainbow_menu.app-main-37:/drawable/calendar_day_selected.xml"
+    }
+]

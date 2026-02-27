@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">@color/purple_accent</color>
+    <color name="bg_card">@color/purple_card</color>
+    <color name="bg_main">@color/purple_light</color>
+    <color name="black">#000000</color>
+    <color name="cat_bakery">#D7CCC8</color>
+    <color name="cat_cold">#E8F5E9</color>
+    <color name="cat_drink">#B3E5FC</color>
+    <color name="cat_eggs">#FFF9C4</color>
+    <color name="cat_meal">#FFE0B2</color>
+    <color name="cat_meat">#FFCDD2</color>
+    <color name="cat_noodles">#C5CAE9</color>
+    <color name="cat_other">#DCEDC8</color>
+    <color name="cat_porridge">#FFE0B2</color>
+    <color name="cat_soup">#D1C4E9</color>
+    <color name="cat_staple">#D7CCC8</color>
+    <color name="cat_steamed">#E1BEE7</color>
+    <color name="cat_steamed_dish">#E0F7FA</color>
+    <color name="cat_stewed">#F3E5F5</color>
+    <color name="cat_veggie">#C8E6C9</color>
+    <color name="ic_launcher_background">#3DDC84</color>
+    <color name="ios_blue">#7C4DFF</color>
+    <color name="ios_gray">#8E8E93</color>
+    <color name="ios_gray2">#AEAEB2</color>
+    <color name="ios_gray3">#C7C7CC</color>
+    <color name="ios_gray4">#D1D1D6</color>
+    <color name="ios_gray5">#E5E5EA</color>
+    <color name="ios_gray6">#F2F2F7</color>
+    <color name="ios_green">#4CAF50</color>
+    <color name="ios_label">#2D1B4E</color>
+    <color name="ios_orange">#FFAB40</color>
+    <color name="ios_red">#FF5252</color>
+    <color name="ios_secondary_label">#6B5B7A</color>
+    <color name="ios_separator">#E0D5E8</color>
+    <color name="ios_tertiary_label">#9B8AA8</color>
+    <color name="meal_breakfast">#FFAB91</color>
+    <color name="meal_dinner">#9FA8DA</color>
+    <color name="meal_lunch">#A5D6A7</color>
+    <color name="meal_snack">#FFF59D</color>
+    <color name="meal_supper">#CE93D8</color>
+    <color name="meal_tea">#BCAAA4</color>
+    <color name="primary">@color/purple_primary</color>
+    <color name="primary_dark">@color/purple_dark</color>
+    <color name="purple_accent">#7C4DFF</color>
+    <color name="purple_card">#FFFFFF</color>
+    <color name="purple_dark">#4527A0</color>
+    <color name="purple_light">#F5F0FF</color>
+    <color name="purple_primary">#6200EA</color>
+    <color name="purple_soft">#EDE7F6</color>
+    <color name="text_primary">@color/ios_label</color>
+    <color name="text_secondary">@color/ios_secondary_label</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">彩虹餐厅</string>
+    <string name="back">返回</string>
+    <string name="breakfast">早餐</string>
+    <string name="category_all">全部</string>
+    <string name="clear">清空</string>
+    <string name="coins">金币</string>
+    <string name="confirm_order">确认下单</string>
+    <string name="dinner">午/晚餐</string>
+    <string name="empty_order_subtitle">去添加一些好吃的吧</string>
+    <string name="empty_order_title">订单是空的</string>
+    <string name="item_count">菜品数量</string>
+    <string name="search_hint">搜索菜品</string>
+    <string name="tab_home">首页</string>
+    <string name="tab_order">订单</string>
+    <string name="tab_profile">我的</string>
+    <string name="tab_random">随机</string>
+    <string name="total">总计</string>
+    <style name="BottomSheetDialogTheme" parent="Theme.Material3.Light.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/BottomSheetStyle</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+    </style>
+    <style name="BottomSheetStyle" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+    <style name="FullWidthDialog" parent="Theme.Material3.Light.Dialog">
+        <item name="android:windowMinWidthMajor">90%</item>
+        <item name="android:windowMinWidthMinor">90%</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.5</item>
+    </style>
+    <style name="Theme.RainbowMenu" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/purple_primary</item>
+        <item name="colorPrimaryVariant">@color/purple_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/purple_accent</item>
+        <item name="colorSecondaryVariant">@color/purple_accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+        
+        
+        <item name="android:statusBarColor">@color/purple_soft</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@color/purple_light</item>
+        <item name="android:navigationBarColor">@color/purple_card</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        
+        
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
+    </style>
+    <style name="iOS">
+    </style>
+    <style name="iOS.Body">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textColor">@color/ios_label</item>
+    </style>
+    <style name="iOS.Button" parent="Widget.Material3.Button">
+        <item name="cornerRadius">12dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="backgroundTint">@color/purple_accent</item>
+    </style>
+    <style name="iOS.Caption">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/ios_secondary_label</item>
+    </style>
+    <style name="iOS.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="cardBackgroundColor">@color/purple_card</item>
+    </style>
+    <style name="iOS.Footnote">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/ios_secondary_label</item>
+    </style>
+    <style name="iOS.Headline">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/purple_dark</item>
+    </style>
+    <style name="iOS.LargeTitle">
+        <item name="android:textSize">34sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/purple_dark</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+    <style name="iOS.Subhead">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/ios_secondary_label</item>
+    </style>
+    <style name="iOS.Title1">
+        <item name="android:textSize">28sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/purple_dark</item>
+    </style>
+    <style name="iOS.Title2">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/purple_dark</item>
+    </style>
+    <style name="iOS.Title3">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/purple_dark</item>
+    </style>
+    <style name="iOSAlertDialog" parent="Theme.Material3.Light.Dialog.Alert">
+        <item name="colorPrimary">@color/purple_accent</item>
+        <item name="android:windowBackground">@drawable/ios_dialog_bg</item>
+        <item name="android:textColorPrimary">@color/ios_label</item>
+        <item name="buttonBarPositiveButtonStyle">@style/iOSDialogButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/iOSDialogButton</item>
+    </style>
+    <style name="iOSDialogButton" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/purple_accent</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">17sp</item>
+    </style>
+</resources>

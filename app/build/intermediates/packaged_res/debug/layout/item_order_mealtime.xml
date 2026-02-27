@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingVertical="12dp">
+
+    <!-- 时间线左侧 -->
+    <FrameLayout
+        android:layout_width="60dp"
+        android:layout_height="match_parent">
+        
+        <View
+            android:id="@+id/timelineLine"
+            android:layout_width="4dp"
+            android:layout_height="match_parent"
+            android:layout_gravity="center_horizontal"
+            android:background="@color/meal_breakfast"/>
+        
+        <View
+            android:id="@+id/timelineDot"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_gravity="center_horizontal|top"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/timeline_dot"/>
+    </FrameLayout>
+
+    <!-- 内容区域 -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:paddingEnd="16dp">
+        
+        <!-- 餐点标题行 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="8dp">
+            
+            <TextView
+                android:id="@+id/mealIcon"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:text="🌅"
+                android:textSize="22sp"
+                android:gravity="center"
+                android:background="@drawable/meal_icon_bg"
+                android:layout_marginEnd="10dp"/>
+            
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+                
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+                    
+                    <TextView
+                        android:id="@+id/mealName"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="早餐"
+                        android:textSize="17sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/purple_dark"/>
+                    
+                    <TextView
+                        android:id="@+id/mealStatus"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="✅ 已完成"
+                        android:textSize="12sp"
+                        android:textColor="@color/ios_green"
+                        android:layout_marginStart="8dp"
+                        android:visibility="gone"/>
+                </LinearLayout>
+                
+                <TextView
+                    android:id="@+id/mealTimeRange"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="06:00-09:00"
+                    android:textSize="12sp"
+                    android:textColor="@color/ios_secondary_label"/>
+            </LinearLayout>
+        </LinearLayout>
+        
+        <!-- 食物列表 - 使用垂直布局 -->
+        <LinearLayout
+            android:id="@+id/foodsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="46dp"/>
+    </LinearLayout>
+</LinearLayout>

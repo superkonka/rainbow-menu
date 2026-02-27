@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bottom_sheet_bg"
+    android:padding="20dp">
+    
+    <!-- 拖拽条 -->
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:background="@color/ios_gray"
+        android:alpha="0.5"
+        android:layout_marginBottom="16dp"/>
+    
+    <!-- 标题 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="选择分类"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/purple_dark"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="20dp"/>
+    
+    <!-- 分类网格 - 自适应列数 -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/categoryRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:overScrollMode="never"/>
+    
+    <!-- 底部间距 -->
+    <View android:layout_width="match_parent" android:layout_height="20dp"/>
+</LinearLayout>

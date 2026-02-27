@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 舒服的紫色系背景 -->
+    <color name="purple_light">#F5F0FF</color>
+    <color name="purple_soft">#EDE7F6</color>
+    <color name="purple_card">#FFFFFF</color>
+    <color name="purple_accent">#7C4DFF</color>
+    <color name="purple_primary">#6200EA</color>
+    <color name="purple_dark">#4527A0</color>
+    
+    <!-- 餐点时间颜色 -->
+    <color name="meal_breakfast">#FFAB91</color>
+    <color name="meal_snack">#FFF59D</color>
+    <color name="meal_lunch">#A5D6A7</color>
+    <color name="meal_tea">#BCAAA4</color>
+    <color name="meal_dinner">#9FA8DA</color>
+    <color name="meal_supper">#CE93D8</color>
+    
+    <!-- iOS 颜色 -->
+    <color name="ios_blue">#7C4DFF</color>
+    <color name="ios_green">#4CAF50</color>
+    <color name="ios_red">#FF5252</color>
+    <color name="ios_orange">#FFAB40</color>
+    
+    <!-- 灰度 -->
+    <color name="ios_gray">#8E8E93</color>
+    <color name="ios_gray2">#AEAEB2</color>
+    <color name="ios_gray3">#C7C7CC</color>
+    <color name="ios_gray4">#D1D1D6</color>
+    <color name="ios_gray5">#E5E5EA</color>
+    <color name="ios_gray6">#F2F2F7</color>
+    
+    <!-- 文本颜色 -->
+    <color name="ios_label">#2D1B4E</color>
+    <color name="ios_secondary_label">#6B5B7A</color>
+    <color name="ios_tertiary_label">#9B8AA8</color>
+    
+    <!-- 分隔线 -->
+    <color name="ios_separator">#E0D5E8</color>
+    
+    <!-- 分类颜色 (早餐) -->
+    <color name="cat_porridge">#FFE0B2</color>      <!-- 粥类 - 淡橙 -->
+    <color name="cat_noodles">#C5CAE9</color>      <!-- 汤面 - 淡紫蓝 -->
+    <color name="cat_eggs">#FFF9C4</color>         <!-- 蛋类 - 淡黄 -->
+    <color name="cat_steamed">#E1BEE7</color>     <!-- 包点 - 淡紫 -->
+    <color name="cat_bakery">#D7CCC8</color>      <!-- 烘焙 - 淡棕 -->
+    <color name="cat_other">#DCEDC8</color>       <!-- 其他 - 淡绿 -->
+    <color name="cat_drink">#B3E5FC</color>       <!-- 饮品 - 淡蓝 -->
+    
+    <!-- 分类颜色 (午晚餐) -->
+    <color name="cat_meat">#FFCDD2</color>        <!-- 小炒 - 淡红 -->
+    <color name="cat_veggie">#C8E6C9</color>      <!-- 蔬菜 - 淡绿 -->
+    <color name="cat_steamed_dish">#E0F7FA</color> <!-- 蒸菜 - 淡青 -->
+    <color name="cat_stewed">#F3E5F5</color>      <!-- 炖品 - 淡紫 -->
+    <color name="cat_meal">#FFE0B2</color>        <!-- 简餐 - 淡橙 -->
+    <color name="cat_staple">#D7CCC8</color>      <!-- 主食 - 淡棕 -->
+    <color name="cat_cold">#E8F5E9</color>        <!-- 凉拌 - 淡绿 -->
+    <color name="cat_soup">#D1C4E9</color>        <!-- 汤类 - 淡紫 -->
+    
+    <!-- 兼容性映射 -->
+    <color name="primary">@color/purple_primary</color>
+    <color name="primary_dark">@color/purple_dark</color>
+    <color name="accent">@color/purple_accent</color>
+    <color name="bg_main">@color/purple_light</color>
+    <color name="bg_card">@color/purple_card</color>
+    <color name="text_primary">@color/ios_label</color>
+    <color name="text_secondary">@color/ios_secondary_label</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

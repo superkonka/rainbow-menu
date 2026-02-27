@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- iOS风格对话框 -->
+    <style name="iOSAlertDialog" parent="Theme.Material3.Light.Dialog.Alert">
+        <item name="colorPrimary">@color/purple_accent</item>
+        <item name="android:windowBackground">@drawable/ios_dialog_bg</item>
+        <item name="android:textColorPrimary">@color/ios_label</item>
+        <item name="buttonBarPositiveButtonStyle">@style/iOSDialogButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/iOSDialogButton</item>
+    </style>
+    
+    <style name="iOSDialogButton" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/purple_accent</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">17sp</item>
+    </style>
+    
+    <!-- 全宽对话框 -->
+    <style name="FullWidthDialog" parent="Theme.Material3.Light.Dialog">
+        <item name="android:windowMinWidthMajor">90%</item>
+        <item name="android:windowMinWidthMinor">90%</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.5</item>
+    </style>
+    
+    <!-- BottomSheetDialog样式 -->
+    <style name="BottomSheetDialogTheme" parent="Theme.Material3.Light.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/BottomSheetStyle</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+    </style>
+    
+    <style name="BottomSheetStyle" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+</resources>

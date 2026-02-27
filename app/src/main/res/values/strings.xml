@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">彩虹餐厅</string>
+    
+    <!-- Tab标签 -->
+    <string name="tab_home">首页</string>
+    <string name="tab_order">订单</string>
+    <string name="tab_random">随机</string>
+    <string name="tab_profile">我的</string>
+    
+    <!-- 按钮文字 -->
+    <string name="back">返回</string>
+    <string name="clear">清空</string>
+    <string name="confirm_order">确认下单</string>
+    <string name="empty_order_title">订单是空的</string>
+    <string name="empty_order_subtitle">去添加一些好吃的吧</string>
+    <string name="search_hint">搜索菜品</string>
+    
+    <!-- 分类 -->
+    <string name="category_all">全部</string>
+    <string name="breakfast">早餐</string>
+    <string name="dinner">午/晚餐</string>
+    
+    <!-- 统计 -->
+    <string name="item_count">菜品数量</string>
+    <string name="total">总计</string>
+    <string name="coins">金币</string>
+</resources>

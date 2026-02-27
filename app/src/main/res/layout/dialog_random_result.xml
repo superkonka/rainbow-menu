@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="32dp"
+    android:background="@drawable/ios_dialog_bg">
+
+    <!-- 标题 -->
+    <TextView
+        android:id="@+id/tvResultTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🎯 转盘选中"
+        android:textSize="20sp"
+        android:textColor="@color/ios_secondary_label"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- 食物大图标 -->
+    <TextView
+        android:id="@+id/tvFoodEmoji"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:text="🍜"
+        android:textSize="80sp"
+        android:gravity="center"
+        android:background="@drawable/circle_bg_ios"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- 食物名称 -->
+    <TextView
+        android:id="@+id/tvFoodName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="番茄鸡蛋面"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/purple_dark"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- 分类 -->
+    <TextView
+        android:id="@+id/tvFoodCategory"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🍜 汤面"
+        android:textSize="16sp"
+        android:textColor="@color/ios_secondary_label"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- 按钮组 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        
+        <Button
+            android:id="@+id/btnTryAgain"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:text="再玩一次"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="@color/purple_accent"
+            android:background="@drawable/ios_button_secondary"/>
+        
+        <Button
+            android:id="@+id/btnAddToOrder"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:text="加入订单"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:background="@drawable/ios_button_bg"/>
+    </LinearLayout>
+</LinearLayout>

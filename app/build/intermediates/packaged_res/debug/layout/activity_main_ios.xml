@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/purple_light">
+
+    <!-- 主内容区域 -->
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/nestedScrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:paddingBottom="80dp"
+        android:clipToPadding="false">
+        
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="16dp">
+            
+            <!-- 顶部间距（状态栏） -->
+            <View android:layout_width="match_parent" android:layout_height="44dp"/>
+            
+            <!-- 标题栏 - 更紧凑 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="12dp">
+                
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="🌈 彩虹餐厅"
+                    android:textSize="28sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/purple_dark"/>
+                
+                <ImageButton
+                    android:id="@+id/btnMenuManager"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_settings"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:padding="8dp"/>
+            </LinearLayout>
+            
+            <!-- 搜索栏 - 更紧凑 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="12dp"
+                android:background="@drawable/ios_search_bg"
+                android:layout_marginBottom="12dp">
+                
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🔍"
+                    android:textSize="16sp"
+                    android:alpha="0.6"/>
+                
+                <EditText
+                    android:id="@+id/etSearch"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:hint="搜索菜品"
+                    android:textSize="15sp"
+                    android:textColor="@color/ios_label"
+                    android:textColorHint="@color/ios_secondary_label"
+                    android:background="@null"
+                    android:layout_marginStart="8dp"
+                    android:imeOptions="actionSearch"
+                    android:singleLine="true"/>
+                
+                <ImageButton
+                    android:id="@+id/btnClearSearch"
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:src="@drawable/ic_close"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:visibility="gone"
+                    android:padding="4dp"/>
+            </LinearLayout>
+            
+            <!-- 分类选择器 - 点击弹出BottomSheet -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+                
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="分类"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/purple_dark"/>
+                
+                <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1"/>
+                
+                <!-- 当前选中分类显示 + 展开按钮 -->
+                <LinearLayout
+                    android:id="@+id/categorySelector"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/category_selector_bg"
+                    android:paddingHorizontal="12dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground">
+                    
+                    <TextView
+                        android:id="@+id/tvSelectedCategory"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="🍽️ 全部"
+                        android:textSize="14sp"
+                        android:textColor="@color/white"
+                        android:textStyle="bold"/>
+                    
+                    <TextView
+                        android:id="@+id/tvExpandIcon"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="▼"
+                        android:textSize="12sp"
+                        android:textColor="@color/white"
+                        android:layout_marginStart="6dp"/>
+                </LinearLayout>
+            </LinearLayout>
+            
+            <!-- 菜品网格 - 使用GridLayoutManager实现两列 -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerViewFoods"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"/>
+            
+            <!-- 底部间距 -->
+            <View android:layout_width="match_parent" android:layout_height="80dp"/>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    
+    <!-- iOS风格底部标签栏 - 更紧凑 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="76dp"
+        android:layout_gravity="bottom"
+        android:orientation="vertical"
+        android:background="@drawable/ios_blur_background"
+        android:elevation="8dp">
+        
+        <!-- 分隔线 - 淡紫 -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="@color/ios_separator"/>
+        
+        <!-- Tab按钮 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:paddingTop="8dp">
+            
+            <LinearLayout
+                android:id="@+id/tabHome"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center_horizontal"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="?attr/selectableItemBackground">
+                
+                <TextView
+                    android:id="@+id/iconHome"
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:text="🏠"
+                    android:textSize="22sp"
+                    android:gravity="center"/>
+                
+                <TextView
+                    android:id="@+id/labelHome"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="首页"
+                    android:textSize="10sp"
+                    android:textColor="@color/purple_accent"
+                    android:layout_marginTop="2dp"/>
+            </LinearLayout>
+            
+            <LinearLayout
+                android:id="@+id/tabOrder"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center_horizontal"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="?attr/selectableItemBackground">
+                
+                <FrameLayout
+                    android:layout_width="26dp"
+                    android:layout_height="26dp">
+                    
+                    <TextView
+                        android:id="@+id/iconOrder"
+                        android:layout_width="26dp"
+                        android:layout_height="26dp"
+                        android:text="📝"
+                        android:textSize="22sp"
+                        android:gravity="center"
+                        android:alpha="0.5"/>
+                    
+                    <TextView
+                        android:id="@+id/badgeOrder"
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:text="0"
+                        android:textSize="10sp"
+                        android:textColor="@color/white"
+                        android:textStyle="bold"
+                        android:gravity="center"
+                        android:background="@drawable/ios_badge"
+                        android:layout_gravity="top|end"
+                        android:visibility="gone"/>
+                </FrameLayout>
+                
+                <TextView
+                    android:id="@+id/labelOrder"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="订单"
+                    android:textSize="10sp"
+                    android:textColor="@color/ios_gray"
+                    android:layout_marginTop="2dp"/>
+            </LinearLayout>
+            
+            <LinearLayout
+                android:id="@+id/tabRandom"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center_horizontal"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="?attr/selectableItemBackground">
+                
+                <TextView
+                    android:id="@+id/iconRandom"
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:text="🎲"
+                    android:textSize="22sp"
+                    android:gravity="center"
+                    android:alpha="0.5"/>
+                
+                <TextView
+                    android:id="@+id/labelRandom"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="随机"
+                    android:textSize="10sp"
+                    android:textColor="@color/ios_gray"
+                    android:layout_marginTop="2dp"/>
+            </LinearLayout>
+            
+            <LinearLayout
+                android:id="@+id/tabProfile"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center_horizontal"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="?attr/selectableItemBackground">
+                
+                <TextView
+                    android:id="@+id/iconProfile"
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:text="📅"
+                    android:textSize="22sp"
+                    android:gravity="center"
+                    android:alpha="0.5"/>
+                
+                <TextView
+                    android:id="@+id/labelProfile"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="日历"
+                    android:textSize="10sp"
+                    android:textColor="@color/ios_gray"
+                    android:layout_marginTop="2dp"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

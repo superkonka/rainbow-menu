@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="6dp"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="2dp"
+    app:cardBackgroundColor="@color/white">
+    
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+        
+        <!-- 顶部：图标和添加按钮 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+            
+            <!-- 图标背景 -->
+            <FrameLayout
+                android:id="@+id/iconBg"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:background="@drawable/food_icon_bg">
+                
+                <TextView
+                    android:id="@+id/tvEmoji"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="🍜"
+                    android:textSize="24sp"/>
+            </FrameLayout>
+            
+            <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1"/>
+            
+            <!-- 添加按钮 -->
+            <ImageButton
+                android:id="@+id/btnAdd"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/ios_plus_icon"
+                android:background="@drawable/ios_add_button"
+                android:padding="6dp"/>
+        </LinearLayout>
+        
+        <!-- 菜品名称 -->
+        <TextView
+            android:id="@+id/tvName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="番茄鸡蛋面"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="@color/ios_label"
+            android:layout_marginTop="10dp"
+            android:maxLines="1"
+            android:ellipsize="end"/>
+        
+        <!-- 分类和价格 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="4dp">
+            
+            <TextView
+                android:id="@+id/tvCategory"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="面食"
+                android:textSize="12sp"
+                android:textColor="@color/ios_secondary_label"
+                android:maxLines="1"
+                android:ellipsize="end"/>
+            
+            <TextView
+                android:id="@+id/tvPrice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="12"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="@color/purple_accent"/>
+            
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="金币"
+                android:textSize="11sp"
+                android:textColor="@color/ios_secondary_label"
+                android:layout_marginStart="2dp"/>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

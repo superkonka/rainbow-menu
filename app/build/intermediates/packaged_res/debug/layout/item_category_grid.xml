@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="10dp"
+    android:layout_margin="4dp"
+    android:background="@drawable/category_grid_item_bg"
+    android:clickable="true"
+    android:focusable="true">
+    
+    <TextView
+        android:id="@+id/tvEmoji"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🍽️"
+        android:textSize="24sp"
+        android:layout_marginBottom="4dp"/>
+    
+    <TextView
+        android:id="@+id/tvName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="全部"
+        android:textSize="12sp"
+        android:textColor="@color/ios_label"
+        android:maxLines="1"
+        android:ellipsize="end"/>
+</LinearLayout>

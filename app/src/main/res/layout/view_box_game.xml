@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal">
+
+    <!-- 提示文字 -->
+    <TextView
+        android:id="@+id/tvHint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="点击盲盒，看看里面藏着什么惊喜！"
+        android:textSize="18sp"
+        android:textColor="@color/purple_dark"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- 盲盒网格 -->
+    <GridLayout
+        android:id="@+id/boxesContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:columnCount="3"
+        android:rowCount="2"
+        android:layout_gravity="center">
+        <!-- 动态添加盲盒 -->
+    </GridLayout>
+
+    <!-- 底部装饰 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🎁 ✨ 🎁 ✨ 🎁"
+        android:textSize="24sp"
+        android:layout_marginTop="40dp"/>
+</LinearLayout>

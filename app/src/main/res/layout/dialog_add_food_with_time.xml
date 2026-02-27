@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/ios_dialog_bg">
+
+    <!-- 食物信息 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="20dp">
+        
+        <TextView
+            android:id="@+id/tvFoodEmoji"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:text="🍜"
+            android:textSize="40sp"
+            android:gravity="center"
+            android:background="@drawable/circle_bg_ios"
+            android:layout_marginEnd="16dp"/>
+        
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            
+            <TextView
+                android:id="@+id/tvFoodName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="番茄鸡蛋面"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/purple_dark"/>
+            
+            <TextView
+                android:id="@+id/tvFoodCategory"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🍜 汤面"
+                android:textSize="14sp"
+                android:textColor="@color/ios_secondary_label"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- 日期选择 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="选择日期"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/purple_dark"
+        android:layout_marginBottom="12dp"/>
+    
+    <RadioGroup
+        android:id="@+id/dateGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="20dp">
+        
+        <RadioButton
+            android:id="@+id/rbToday"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_weight="1"
+            android:text="今天"
+            android:textSize="15sp"
+            android:checked="true"
+            android:background="@drawable/radio_button_selector"
+            android:button="@null"
+            android:gravity="center"
+            android:layout_marginEnd="8dp"/>
+        
+        <RadioButton
+            android:id="@+id/rbTomorrow"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_weight="1"
+            android:text="明天"
+            android:textSize="15sp"
+            android:background="@drawable/radio_button_selector"
+            android:button="@null"
+            android:gravity="center"
+            android:layout_marginStart="8dp"/>
+    </RadioGroup>
+
+    <!-- 时间段选择（只显示三餐） -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="选择用餐时间"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/purple_dark"
+        android:layout_marginBottom="12dp"/>
+    
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="20dp">
+        
+        <RadioButton
+            android:id="@+id/rbBreakfast"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="🌅 早餐"
+            android:textSize="15sp"
+            android:background="@drawable/radio_button_selector"
+            android:button="@null"
+            android:gravity="center"
+            android:layout_margin="4dp"/>
+        
+        <RadioButton
+            android:id="@+id/rbLunch"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="☀️ 午餐"
+            android:textSize="15sp"
+            android:background="@drawable/radio_button_selector"
+            android:button="@null"
+            android:gravity="center"
+            android:layout_margin="4dp"/>
+        
+        <RadioButton
+            android:id="@+id/rbDinner"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="🌙 晚餐"
+            android:textSize="15sp"
+            android:background="@drawable/radio_button_selector"
+            android:button="@null"
+            android:gravity="center"
+            android:layout_margin="4dp"/>
+    </LinearLayout>
+
+    <!-- 按钮组 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        
+        <Button
+            android:id="@+id/btnCancel"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:text="取消"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="@color/purple_accent"
+            android:background="@drawable/ios_button_secondary"/>
+        
+        <Button
+            android:id="@+id/btnConfirm"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:text="确认添加"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:background="@drawable/ios_button_bg"/>
+    </LinearLayout>
+</LinearLayout>

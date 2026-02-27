@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal">
+
+    <!-- 提示文字 -->
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="点击按钮开始转盘！"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/purple_dark"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- 转盘容器 -->
+    <FrameLayout
+        android:layout_width="320dp"
+        android:layout_height="320dp"
+        android:layout_marginBottom="32dp">
+        
+        <!-- 转盘背景 -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/wheel_bg"/>
+        
+        <!-- 转盘内容 -->
+        <FrameLayout
+            android:id="@+id/wheelLayout"
+            android:layout_width="280dp"
+            android:layout_height="280dp"
+            android:layout_gravity="center">
+            
+            <!-- 转盘圆盘 -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/wheel_circle"/>
+        </FrameLayout>
+        
+        <!-- 中心装饰 -->
+        <View
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_gravity="center"
+            android:background="@drawable/wheel_center"/>
+        
+        <!-- 指针 -->
+        <View
+            android:id="@+id/pointer"
+            android:layout_width="24dp"
+            android:layout_height="48dp"
+            android:layout_gravity="top|center_horizontal"
+            android:layout_marginTop="-8dp"
+            android:background="@drawable/wheel_pointer"/>
+    </FrameLayout>
+
+    <!-- 开始按钮 -->
+    <Button
+        android:id="@+id/btnSpin"
+        android:layout_width="200dp"
+        android:layout_height="56dp"
+        android:text="🎯 开始转盘"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:background="@drawable/ios_button_bg"/>
+</LinearLayout>

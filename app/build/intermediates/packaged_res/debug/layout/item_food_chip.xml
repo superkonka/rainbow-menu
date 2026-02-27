@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="36dp"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:background="@drawable/food_chip_bg"
+    android:paddingStart="12dp"
+    android:paddingEnd="4dp"
+    android:layout_marginEnd="8dp">
+    
+    <TextView
+        android:id="@+id/tvEmoji"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🍜"
+        android:textSize="18sp"
+        android:layout_marginEnd="4dp"/>
+    
+    <TextView
+        android:id="@+id/tvName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="番茄鸡蛋面"
+        android:textSize="14sp"
+        android:textColor="@color/purple_dark"
+        android:layout_marginEnd="4dp"/>
+    
+    <ImageButton
+        android:id="@+id/btnRemove"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:src="@drawable/ic_close"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:padding="4dp"/>
+</LinearLayout>

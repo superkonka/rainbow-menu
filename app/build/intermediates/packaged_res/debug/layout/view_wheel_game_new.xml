@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/purple_light">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- 顶部操作栏：分类选择 + 刷新 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="20dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="12dp">
+            
+            <!-- 分类选择器 -->
+            <LinearLayout
+                android:id="@+id/categorySelector"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/category_selector_bg"
+                android:paddingHorizontal="14dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground">
+                
+                <TextView
+                    android:id="@+id/tvSelectedCategory"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🍽️ 全部分类"
+                    android:textSize="14sp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"/>
+                
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="▼"
+                    android:textSize="10sp"
+                    android:textColor="@color/white"
+                    android:layout_marginStart="6dp"/>
+            </LinearLayout>
+            
+            <!-- 刷新按钮 -->
+            <FrameLayout
+                android:id="@+id/btnRefresh"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_marginStart="12dp"
+                android:background="@drawable/refresh_button_bg"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground">
+                
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="🔄"
+                    android:textSize="20sp"/>
+            </FrameLayout>
+        </LinearLayout>
+
+        <!-- 状态提示 -->
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="点击开始，让转盘决定今天吃什么！"
+            android:textSize="15sp"
+            android:textColor="@color/purple_dark"
+            android:layout_marginBottom="16dp"
+            android:gravity="center"
+            android:paddingHorizontal="24dp"/>
+
+        <!-- 转盘容器 -->
+        <FrameLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp">
+            
+            <!-- 外圈装饰 -->
+            <View
+                android:layout_width="340dp"
+                android:layout_height="340dp"
+                android:layout_gravity="center"
+                android:background="@drawable/wheel_outer_ring"/>
+            
+            <!-- 转盘 -->
+            <com.example.rainbow_menu.LuckyWheelView
+                android:id="@+id/luckyWheel"
+                android:layout_width="300dp"
+                android:layout_height="300dp"
+                android:layout_gravity="center"/>
+            
+            <!-- 指针 -->
+            <com.example.rainbow_menu.WheelPointerView
+                android:id="@+id/wheelPointer"
+                android:layout_width="40dp"
+                android:layout_height="50dp"
+                android:layout_gravity="top|center_horizontal"
+                android:layout_marginTop="-8dp"/>
+            
+            <!-- 中心按钮 -->
+            <FrameLayout
+                android:id="@+id/btnSpinCenter"
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:layout_gravity="center"
+                android:background="@drawable/wheel_spin_button"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground">
+                
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="GO"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/white"/>
+            </FrameLayout>
+        </FrameLayout>
+        
+        <!-- 提示文字 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="💡 长按转盘菜品可单独更换"
+            android:textSize="12sp"
+            android:textColor="@color/ios_secondary_label"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- 底部按钮 -->
+        <Button
+            android:id="@+id/btnSpin"
+            android:layout_width="200dp"
+            android:layout_height="52dp"
+            android:text="🎯 开始转盘"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:background="@drawable/ios_button_gradient"
+            android:elevation="4dp"/>
+    </LinearLayout>
+</FrameLayout>

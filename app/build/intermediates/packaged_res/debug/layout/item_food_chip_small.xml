@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="40dp"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:background="@drawable/food_chip_bg"
+    android:paddingStart="12dp"
+    android:paddingEnd="4dp"
+    android:layout_marginBottom="6dp">
+    
+    <TextView
+        android:id="@+id/tvEmoji"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🍜"
+        android:textSize="18sp"
+        android:layout_marginEnd="8dp"/>
+    
+    <TextView
+        android:id="@+id/tvName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="番茄鸡蛋面"
+        android:textSize="15sp"
+        android:textColor="@color/purple_dark"
+        android:maxLines="1"
+        android:ellipsize="end"/>
+    
+    <TextView
+        android:id="@+id/tvPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="10"
+        android:textSize="13sp"
+        android:textColor="@color/ios_secondary_label"
+        android:layout_marginEnd="8dp"/>
+    
+    <ImageButton
+        android:id="@+id/btnRemove"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:src="@drawable/ic_close"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:padding="4dp"/>
+</LinearLayout>
